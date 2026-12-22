@@ -8,10 +8,12 @@ import {
   Outfit_700Bold,
   useFonts,
 } from '@expo-google-fonts/outfit';
+import { QueryClientProvider } from '@tanstack/react-query';
 import * as SplashScreen from 'expo-splash-screen';
 import { Stack } from 'expo-router/stack';
 import { useEffect } from 'react';
 
+import { queryClient } from '@/lib/query-client';
 import colors from '@/theme/colors.json';
 
 SplashScreen.preventAutoHideAsync();
@@ -36,11 +38,13 @@ export default function RootLayout() {
   }
 
   return (
-    <Stack
-      screenOptions={{
-        headerShown: false,
-        contentStyle: { backgroundColor: colors.night },
-      }}
-    />
+    <QueryClientProvider client={queryClient}>
+      <Stack
+        screenOptions={{
+          headerShown: false,
+          contentStyle: { backgroundColor: colors.night },
+        }}
+      />
+    </QueryClientProvider>
   );
 }
