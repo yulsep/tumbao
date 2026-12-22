@@ -1,0 +1,17 @@
+{
+  "brand": {
+    "tagline": "Hoy se baila."
+  },
+  "tabs": {
+    "agenda": "Agenda",
+    "courses": "Cursos",
+    "venues": "Lugares",
+    "myPlans": "Mis planes"
+  },
+  "screens": {
+    "event": "Evento",
+    "organizer": "Organizador",
+    "settings": "Ajustes",
+    "admin": "Admin"
+  }
+}

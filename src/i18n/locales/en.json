@@ -1,0 +1,17 @@
+{
+  "brand": {
+    "tagline": "Tonight we dance."
+  },
+  "tabs": {
+    "agenda": "Agenda",
+    "courses": "Courses",
+    "venues": "Venues",
+    "myPlans": "My plans"
+  },
+  "screens": {
+    "event": "Event",
+    "organizer": "Organizer",
+    "settings": "Settings",
+    "admin": "Admin"
+  }
+}
