@@ -1,0 +1,9 @@
+# Tumbao is a single-page app: every route (for example /event/123) must load index.html
+# so the app can show the right screen. Real files (images, scripts) are served as they are.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ index.html [L]
+</IfModule>
